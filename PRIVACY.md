@@ -1,6 +1,6 @@
 # Sofadrop privacy policy
 
-Last updated: November 18, 2026
+Last updated: November 28, 2026
 
 Sofadrop is a free app for Android TV, Google TV and Fire TV, made by rfmarcos, an individual developer. It makes wallpapers and a screensaver from movie and TV show lists, on your own device.
 
@@ -19,7 +19,7 @@ To work, Sofadrop connects directly from your device to these services. As with 
 | Service | What for | What it receives |
 |---|---|---|
 | [TMDB](https://www.themoviedb.org/privacy-policy) | Lists, images and details of titles, where to watch them | Titles requested, language and country you chose; your access token, if you connect an account |
-| [Trakt](https://trakt.tv/privacy) | Optional: your lists, ratings and watch history | Your access token, if you connect an account |
+| [Trakt](https://trakt.tv/privacy) | Optional: your lists, ratings and watch history | Your access token, if you connect an account; the usernames of the public profiles you add |
 | [Simkl](https://simkl.com/privacy/) | Optional: your lists and watch history | Your access token, if you connect an account |
 | [MDBList](https://mdblist.com/) | Optional: ratings and lists | Your API key or access token, if you connect an account; titles requested |
 | [Plex](https://www.plex.tv/about/privacy-legal/) | Optional: lists and watch history from your Plex server, opening titles in the Plex app | Your Plex access token, if you connect an account; your server receives the requests for your library |
