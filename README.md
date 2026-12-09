@@ -10,34 +10,34 @@
   <a href="https://github.com/rfmarcos/sofadrop/releases/latest"><img src="https://img.shields.io/github/v/release/rfmarcos/sofadrop?label=release&amp;logo=github&amp;color=FB8B2F&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Latest release"></a>
   <a href="https://github.com/rfmarcos/sofadrop/releases"><img src="https://img.shields.io/github/downloads/rfmarcos/sofadrop/total?label=downloads&amp;logo=github&amp;color=F76B3B&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Downloads"></a>
   <a href="#-installation"><img src="https://img.shields.io/badge/Downloader-7882519-F44C46?logo=android&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Downloader code 7882519"></a>
-  <a href="#google-play-test"><img src="https://img.shields.io/badge/Google%20Play-beta-E33553?logo=googleplay&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Google Play beta"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-C62660?logo=apache&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="License: Apache 2.0"></a>
-  <a href="https://ko-fi.com/rfmarcos"><img src="https://img.shields.io/badge/support-Ko--fi-A8186E?logo=kofi&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Support on Ko-fi"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.rfmarcos.sofadrop"><img src="https://img.shields.io/badge/Google%20Play-get%20it-E33553?logo=googleplay&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Get it on Google Play"></a>
+  <a href="https://ko-fi.com/rfmarcos"><img src="https://img.shields.io/badge/support-Ko--fi-C62660?logo=kofi&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
 Sofadrop is an Android TV and Google TV app that turns your TV's screensaver or [Projectivy Launcher](https://github.com/spocky/miproja1) home screen into a rotating showcase of **movies and TV shows** from the lists you choose: what's trending, your Trakt or Simkl lists, any public Trakt or MDBList list, your own Plex or Jellyfin library… Everything is generated **on your TV**, with a live preview.
 
-![Sofadrop on Projectivy's home screen](docs/images/projectivy_home_en.jpg)
+![The Mandalorian and Grogu on Projectivy's home screen](docs/images/projectivy_home_en.jpg)
 
-> ⚠️ Projectivy marks third-party wallpaper providers as a **Premium** feature. No Premium? You can still use Sofadrop's built-in screensaver for free, or [androidtvbackground-reddit](https://github.com/rfmarcos/androidtvbackground-reddit) publishes wallpapers with the same design to [r/AndroidTVWallpapers](https://www.reddit.com/r/AndroidTVWallpapers) (English) and [r/AndroidTVWallpapersES](https://www.reddit.com/r/AndroidTVWallpapersES) (Spanish), which work with Projectivy's free Reddit source: simpler, but nothing to install.
+> ⚠️ Projectivy marks third-party wallpaper providers as a **Premium** feature. No Premium? Sofadrop's built-in screensaver works without Projectivy, and [*Save in a folder*](docs/SETTINGS.md#folder) gives the wallpapers to launchers that show a folder's images.
 
 ## ✅ What you need
 
 | | What it needs |
 |---|---|
 | **Wallpapers** on the home screen | [Projectivy Launcher](https://github.com/spocky/miproja1) with **Premium**. Other launchers that show a folder's images (Monet Launcher…) can use [*Save in a folder*](docs/SETTINGS.md#folder). |
-| **Screensaver** | Nothing else. It starts on its own on Android TV, and on Google TV and Fire OS 7 after a [one-time step from a computer](docs/SCREENSAVER.md). Anywhere, *Start screensaver* shows it until you press a button. |
+| **Screensaver** | Nothing else. On Android TV you choose it in the TV's settings; Google TV and Fire OS 7 need a [one-time step from a computer](docs/SCREENSAVER.md); Fire OS 8.1 and above can't use it as the TV's screensaver. Anywhere, *Start screensaver* shows it until you press a button. |
 
 ## ✨ Features
 
-* 🎬 **Your lists**: TMDB (no account needed), Trakt, Simkl and MDBList lists and watchlists, public Trakt/MDBList lists, and your **Plex** or **Jellyfin** library.
+* 🎬 **Your lists**: TMDB (no account needed, also *Because you watched* and any TMDB list), Trakt, Simkl and MDBList lists and watchlists, upcoming episodes of your Trakt shows, public Trakt/MDBList lists, and your **Plex** or **Jellyfin** libraries, collections and playlists. One search finds lists on every service, and each list can have its own share of wallpapers and priority.
 * 📱 **Nothing to type on the TV**: accounts connect with a QR code.
 * 🖼️ **Clean wallpapers**: the title's logo, ratings (IMDb, Rotten Tomatoes, Metacritic, Letterboxd, MyAnimeList…), year, release dates, genres, synopsis (including full scrolling synopses) and cast, placed in fixed, rotating or custom positions.
-* 📺 **Where to watch it**: the streaming services in your country, and the ▶ icon (or **OK** in the screensaver) opens the title across 28 streaming platforms, a trailer player of your choice, or Nuvio, Stremio, WuPlay, Plex or Jellyfin.
-* 🎯 **The card you're on** (beta): the wallpaper becomes the movie or episode you're on in Projectivy's channels, with optional dark, blurred or card-colour backgrounds on other cards.
-* ✅ **Watched titles**: marked or hidden, from your Trakt, Simkl, Plex or Jellyfin history.
-* 🔎 **Filters**: age, rating, genres (including a separate Anime filter), language, blocked titles… per list or for all.
+* 📺 **Where to watch it**: the streaming services in your country, and the ▶ icon (or **OK** in the screensaver) opens the title across 28 streaming platforms, a trailer player of your choice, or Nuvio, Stremio, WuPlay, ARVIO, STRMR, AIOStreams, Plex or Jellyfin.
+* 🎯 **The card you're on**: the wallpaper becomes the movie or episode you're on in Projectivy's channels, with optional dark, blurred or card-colour backgrounds on other cards.
+* ✅ **Watched titles**: marked or hidden, from your Trakt, Simkl, MDBList, Plex or Jellyfin history.
+* 🔎 **Filters**: age, rating, genres (including a separate Anime filter), language, only on your streaming platforms, blocked titles… per list or for all.
 * 🌙 **Screensaver**: shows the wallpapers full screen with a clock and the weather, also without Projectivy.
+* 👑 **Supporter extras** (one-time purchase on Google Play): clock colours that follow each wallpaper, more clock styles, an animated weather icon with the forecast, and a rest mode that dims or blacks out the screen (OLED-friendly) at night or after a while. Everything else stays free.
 * 🌍 **22 languages**, and it **updates itself**.
 
 All the options are in the [settings guide](docs/SETTINGS.md).
@@ -46,35 +46,28 @@ All the options are in the [settings guide](docs/SETTINGS.md).
 
 | | |
 |---|---|
-| ![Minions & Monsters on Projectivy's home screen](docs/images/projectivy_home_minions.jpg) | ![Mutiny on Projectivy's home screen](docs/images/projectivy_home_mutiny.jpg) |
-| ![Stranger Things, each actor's photo next to their name](docs/images/wallpaper_en_cast.jpg) | ![The Sofadrop screensaver with its clock](docs/images/screensaver_en.jpg) |
+| ![On a Severance card in Projectivy, the wallpaper becomes Severance](docs/images/projectivy_focused_card.jpg) | ![Sofadrop's settings, with the live preview](docs/images/settings_en.jpg) |
+| ![Stranger Things, each actor's photo next to their name](docs/images/wallpaper_en_cast.jpg) | ![The Sofadrop screensaver on The Odyssey, its clock in the wallpaper's colour](docs/images/screensaver_en.jpg) |
+| | ![Rest mode (Supporter): only the logo and the clock on a black screen](docs/images/rest_mode_en.jpg) |
 
 ## 📥 Installation
 
-1. **With [Downloader](https://www.aftvnews.com/downloader/)**, enter the code **`7882519`**. Or download the latest APK: [**sofadrop.apk**](https://github.com/rfmarcos/sofadrop/releases/latest/download/sofadrop.apk).
+1. <a id="google-play-test"></a>Install it from **[Google Play](https://play.google.com/store/apps/details?id=com.rfmarcos.sofadrop)** on your TV (search for *Sofadrop*). Or, **with [Downloader](https://www.aftvnews.com/downloader/)**, enter the code **`7882519`**, or download the latest APK: [**sofadrop.apk**](https://github.com/rfmarcos/sofadrop/releases/latest/download/sofadrop.apk).
 2. For wallpapers, in Projectivy go to **Settings → Appearance → Wallpaper → Launcher wallpaper** and pick **🔌 Sofadrop**.
 3. Choose **Configure** there (or open Sofadrop from your apps): a short **guided setup** asks for your lists and style, with a live preview.
 
-> **Google Play Protect** may block the install. Choose **More details → Install anyway**.
+Both versions are the same app. The Google Play one updates through Google Play and is where the Supporter extras are bought; the APK updates itself. Installing the Google Play version over the APK keeps your settings.
 
-### <a id="google-play-test"></a>🧪 Google Play test
-
-Sofadrop is coming to Google Play and needs testers with a Google TV or Android TV. Using **the same Google account as your TV**:
-
-1. Join [**groups.google.com/g/sofadrop-testers**](https://groups.google.com/g/sofadrop-testers/about).
-2. Accept the test at [**play.google.com/apps/testing/com.rfmarcos.sofadrop**](https://play.google.com/apps/testing/com.rfmarcos.sofadrop).
-3. Install it from [**Google Play**](https://play.google.com/store/apps/details?id=com.rfmarcos.sofadrop). If you already have Sofadrop, your settings are kept.
-
-Please stay at least 14 days: Google asks for 12 testers over 14 days before publishing.
+> **Google Play Protect** may block the APK's install. Choose **More details → Install anyway**.
 
 <a id="screensaver"></a>
 ## 🌙 Screensaver
 
-Choose *Settings → Screensaver → Use as the TV's screensaver*. On Google TV and Fire TV it takes a one-time step from a computer: see **[how to switch it on](docs/SCREENSAVER.md)**.
+Choose *Settings → Screensaver → Use as the TV's screensaver*: Sofadrop recognises your TV and opens the right settings or steps. Google TV and Fire OS 7 need a one-time step from a computer; Fire OS 8.1 and above don't allow it. See **[how to switch it on on each device](docs/SCREENSAVER.md)**.
 
 ## ☕ Support
 
-Sofadrop is free and open source. If you enjoy it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/rfmarcos). Bug reports and ideas are welcome in the [issues](../../issues); to build it yourself, see [BUILDING.md](BUILDING.md).
+Sofadrop is free. If you enjoy it, you can become a Supporter on Google Play or [buy me a coffee on Ko-fi](https://ko-fi.com/rfmarcos). Bug reports and ideas are welcome in the [issues](../../issues).
 
 ## 🧾 Credits
 
@@ -89,4 +82,4 @@ Sofadrop is free and open source. If you enjoy it, you can [buy me a coffee on K
 
 ## 📜 License
 
-Apache License 2.0, see [LICENSE](LICENSE).
+Sofadrop is free to use, but from 1.3.0 on it isn't open source. Version 1.2.4 and earlier were published under the Apache License 2.0 ([LICENSE](LICENSE)), and their code stays available under it.
