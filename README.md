@@ -14,7 +14,7 @@
   <a href="https://ko-fi.com/rfmarcos"><img src="https://img.shields.io/badge/support-Ko--fi-C62660?logo=kofi&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
-Sofadrop is an Android TV and Google TV app that turns your TV's screensaver or the home screen of a compatible launcher (such as [Projectivy Launcher](https://github.com/spocky/miproja1) or Monet Launcher) into a rotating showcase of **movies and TV shows** from the lists you choose: what's trending, your Trakt or Simkl lists, any public Trakt or MDBList list, your own Plex or Jellyfin library… Everything runs **locally on your TV**, with a live preview.
+Sofadrop is an Android TV and Google TV app that turns your TV's screensaver or the home screen of a compatible launcher (such as [Projectivy Launcher](https://github.com/spocky/miproja1) or [Monet Launcher](https://github.com/Klevico/Monet-Launcher)) into a rotating showcase of **movies and TV shows** from the lists you choose: what's trending, your Trakt or Simkl lists, any public Trakt or MDBList list, your own Plex or Jellyfin library… Everything runs **locally on your TV**, with a live preview.
 
 ![The Mandalorian and Grogu on Projectivy's home screen](docs/images/projectivy_home_en.jpg)
 
@@ -24,7 +24,7 @@ Watch the 1-minute demo on YouTube: **[English](https://www.youtube.com/watch?v=
 
 | Mode | Requirements |
 |---|---|
-| **Home screen wallpapers** | A launcher supporting wallpaper plugins — such as **[Projectivy Launcher](https://github.com/spocky/miproja1)** (requires Premium for plugins) or **Monet Launcher** (`v1.1.8+`, free native plugin support including scrolling synopsis videos and the ▶ button) — or [*Save in a folder*](docs/SETTINGS.md#folder) for folder-based launchers (static images only). |
+| **Home screen wallpapers** | A launcher supporting wallpaper plugins — such as **[Projectivy Launcher](https://github.com/spocky/miproja1)** (requires Premium for plugins) or **[Monet Launcher](https://github.com/Klevico/Monet-Launcher)** (`v1.1.8+`, free native plugin support including scrolling synopsis videos and the ▶ button) — or [*Save in a folder*](docs/SETTINGS.md#folder) for folder-based launchers (static images only). |
 | **Screensaver** | Works with any launcher. On Android TV, pick Sofadrop in the TV's screensaver settings; Google TV and Fire OS 7 need a [one-time ADB step from a computer](docs/SCREENSAVER.md) (Fire OS 8.1+ blocks third-party screensavers). Anywhere, *Start screensaver* runs it until you press a button. |
 
 ## Features
