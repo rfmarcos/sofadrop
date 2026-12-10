@@ -14,7 +14,7 @@
   <a href="https://ko-fi.com/rfmarcos"><img src="https://img.shields.io/badge/support-Ko--fi-C62660?logo=kofi&amp;style=for-the-badge&amp;labelColor=0F0F1F&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
-Sofadrop is an Android TV and Google TV app that turns your TV's screensaver or [Projectivy Launcher](https://github.com/spocky/miproja1) home screen into a rotating showcase of **movies and TV shows** from the lists you choose: what's trending, your Trakt or Simkl lists, any public Trakt or MDBList list, your own Plex or Jellyfin library… Everything runs **locally on your TV**, with a live preview.
+Sofadrop is an Android TV and Google TV app that turns your TV's screensaver or the home screen of a compatible launcher (such as [Projectivy Launcher](https://github.com/spocky/miproja1) or Monet Launcher) into a rotating showcase of **movies and TV shows** from the lists you choose: what's trending, your Trakt or Simkl lists, any public Trakt or MDBList list, your own Plex or Jellyfin library… Everything runs **locally on your TV**, with a live preview.
 
 ![The Mandalorian and Grogu on Projectivy's home screen](docs/images/projectivy_home_en.jpg)
 
@@ -24,7 +24,7 @@ Watch the 1-minute demo on YouTube: **[English](https://www.youtube.com/watch?v=
 
 | Mode | Requirements |
 |---|---|
-| **Home screen wallpapers** | [Projectivy Launcher](https://github.com/spocky/miproja1) with **Premium** (Projectivy requires Premium for plugins). Launchers that show images from a folder can use [*Save in a folder*](docs/SETTINGS.md#folder) instead (static images only). |
+| **Home screen wallpapers** | A launcher supporting wallpaper plugins — such as **[Projectivy Launcher](https://github.com/spocky/miproja1)** (requires Premium for plugins) or **Monet Launcher** (`v1.1.8+`, free native plugin support including scrolling synopsis videos and the ▶ button) — or [*Save in a folder*](docs/SETTINGS.md#folder) for folder-based launchers (static images only). |
 | **Screensaver** | Works with any launcher. On Android TV, pick Sofadrop in the TV's screensaver settings; Google TV and Fire OS 7 need a [one-time ADB step from a computer](docs/SCREENSAVER.md) (Fire OS 8.1+ blocks third-party screensavers). Anywhere, *Start screensaver* runs it until you press a button. |
 
 ## Features
@@ -33,10 +33,10 @@ Watch the 1-minute demo on YouTube: **[English](https://www.youtube.com/watch?v=
 * **QR account sign-in**: connect accounts from your phone with a QR code.
 * **Customizable wallpapers**: title logo, ratings (IMDb, Rotten Tomatoes, Metacritic, Letterboxd, MyAnimeList…), year, release dates, genres, synopsis (including full scrolling synopses) and cast, in fixed, rotating or custom positions.
 * **Where to watch**: streaming availability in your country, and the ▶ button (or **OK** in the screensaver) opens the title across 28 streaming platforms, a trailer player of your choice, or Nuvio, Stremio, WuPlay, ARVIO, STRMR, AIOStreams, Plex or Jellyfin.
-* **Focused card** (Projectivy): the wallpaper switches to the movie or episode you highlight in Projectivy's channels, with optional dark, blurred or custom backgrounds on other cards.
+* **Focused card** (in launchers that report card focus, such as Projectivy): the wallpaper switches to the movie or episode you highlight in its channels, with optional dark, blurred or custom backgrounds on other cards.
 * **Watched titles**: mark or hide what you've seen using your Trakt, Simkl, MDBList, Plex or Jellyfin history.
 * **Filters**: age, rating, genres (including a separate Anime filter), countries of origin, language, only on your streaming platforms, blocked titles (globally or per list).
-* **Screensaver**: full-screen slideshow with clock and weather, working with or without Projectivy.
+* **Screensaver**: full-screen slideshow with clock and weather, working standalone with any launcher.
 * **Supporter extras** (optional one-time purchase on Google Play): wallpaper-matched clock colours, more clock styles, an animated weather icon with forecast, and an OLED-friendly rest mode that dims or blacks out the screen at night or after idle time. Everything else is free, with no ads.
 * **22 languages**, with built-in self-updates on the GitHub APK.
 
@@ -52,7 +52,7 @@ All options are documented in the [settings guide](docs/SETTINGS.md).
 ## Installation
 
 1. <a id="google-play-test"></a>Install it from **[Google Play](https://play.google.com/store/apps/details?id=com.rfmarcos.sofadrop)** on your TV (search for *Sofadrop*). Or, **with [Downloader](https://www.aftvnews.com/downloader/)**, enter the code **`7882519`**, or download the latest APK: [**sofadrop.apk**](https://github.com/rfmarcos/sofadrop/releases/latest/download/sofadrop.apk).
-2. For wallpapers, in Projectivy go to **Settings → Appearance → Wallpaper → Launcher wallpaper** and pick **🔌 Sofadrop**.
+2. For wallpapers, open a compatible launcher's wallpaper plugin settings and pick **🔌 Sofadrop** (e.g. **Settings → Appearance → Wallpaper → Launcher wallpaper** in Projectivy, or the wallpaper provider setting in Monet Launcher — Sofadrop connects automatically on first request), or enable *Wallpapers → Save in a folder* for folder-based launchers.
 3. Choose **Configure** there (or open Sofadrop from your apps): a short **guided setup** asks for your lists and style, with a live preview.
 
 Both versions are the same app. The Google Play one updates through Google Play and is where the Supporter extras are bought; the APK updates itself. Installing the Google Play version over the APK keeps your settings.
